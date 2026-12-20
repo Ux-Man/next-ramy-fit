@@ -1,0 +1,74 @@
+{
+  "1": [
+    "media/motion/cable-incline-chest-fly.gif",
+    "media/motion/machine-chest-press.gif",
+    "media/motion/machine-plate-loaded-decline-chest-press.gif",
+    "media/motion/machine-plate-loaded-decline-chest-press.gif",
+    "media/motion/cable-pec-fly.gif",
+    "media/motion/machine-pulldown.gif",
+    "media/motion/machine-overhand-row.gif",
+    "media/motion/machine-seated-cable-row.gif",
+    "media/motion/cable-single-arm-neutral-grip-row.gif"
+  ],
+  "2": [
+    "media/motion/machine-leg-extension.gif",
+    "media/motion/machine-standing-hamstring-curl.gif",
+    "media/motion/machine-hack-squat.gif",
+    "media/motion/machine-leg-press.gif",
+    "media/motion/cable-goblet-squat.gif",
+    "media/motion/machine-seated-calf-raises.gif",
+    "media/motion/cable-bar-curl.gif",
+    "media/motion/cable-single-arm-bayesian-curl.gif",
+    "media/motion/cable-rope-hammer-curl.gif",
+    "media/motion/cable-bilateral-high-cable-curl.gif"
+  ],
+  "3": [
+    "media/motion/machine-overhand-overhead-press.gif",
+    "media/motion/cable-bar-front-raise.gif",
+    "media/motion/machine-standing-lateral-raise.gif",
+    "media/motion/machine-reverse-fly.gif",
+    "media/motion/cable-seated-rope-face-pull.gif",
+    "media/motion/machine-standing-shrug.gif",
+    "media/motion/cable-rope-pushdown.gif",
+    "media/motion/cable-rope-overhead-tricep-extension.gif",
+    "media/motion/cable-tricep-kickback.gif"
+  ],
+  "4": [
+    "media/motion/machine-pulldown.gif",
+    "media/motion/machine-seated-cable-row.gif",
+    "media/motion/machine-chest-supported-t-bar-row.gif",
+    "media/motion/machine-plate-loaded-seal-row.gif",
+    "media/motion/machine-plate-loaded-low-row.gif",
+    "media/motion/smith-machine-romanian-deadlift.gif",
+    "media/motion/machine-plate-loaded-low-row.gif",
+    "media/motion/machine-chest-press.gif",
+    "media/motion/cable-pec-fly.gif",
+    "media/motion/smith-machine-close-grip-bench-press.gif",
+    "media/motion/machine-pec-fly.gif"
+  ],
+  "5": [
+    "media/motion/smith-machine-squat.gif",
+    "media/motion/machine-leg-extension.gif",
+    "media/motion/machine-hamstring-curl.gif",
+    "media/motion/machine-leg-press.gif",
+    "media/motion/smith-machine-reverse-lunge.gif",
+    "media/motion/machine-standing-calf-raises.gif",
+    "media/motion/cable-twisting-curl.gif",
+    "media/motion/cable-bar-curl.gif",
+    "media/motion/machine-bicep-curl.gif",
+    "media/motion/cable-rope-hammer-curl.gif",
+    "media/motion/cable-bilateral-high-cable-curl.gif"
+  ],
+  "6": [
+    "media/motion/cable-low-single-arm-lateral-raise.gif",
+    "media/motion/cable-rope-front-raise.gif",
+    "media/motion/machine-overhand-overhead-press.gif",
+    "media/motion/machine-reverse-fly.gif",
+    "media/motion/machine-standing-lateral-raise.gif",
+    "media/motion/cable-seated-rope-face-pull.gif",
+    "media/motion/cable-rope-overhead-tricep-extension.gif",
+    "media/motion/cable-rope-pushdown.gif",
+    "media/motion/machine-cable-v-bar-push-downs.gif",
+    "media/motion/cable-bar-reverse-grip-pushdown.gif"
+  ]
+}

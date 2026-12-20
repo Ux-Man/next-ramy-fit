@@ -1,0 +1,10 @@
+const splitNames=['دفع A','سحب A','أرجل A','دفع B','سحب B','أرجل B'];
+const renderBeforeNotes=render;
+render=function(){renderBeforeNotes();if(view==='Workout'){
+ main.querySelector('.hero .tag').textContent=splitNames[day]+' · خطة مقترحة';
+ main.insertAdjacentHTML('beforeend',`<aside class="sourcewarning health-note"><strong>قبل التمرين: هبوط السكر المتكرر يحتاج خطة مع طبيبك</strong><p>هذه تقسيمة تمارين مقترحة، وليست تصريحًا ببدء تمرين شديد، قِس السكر قبل التمرين، وخذ جهاز القياس ومصدر سكر سريع، ولا تبدأ أثناء الهبوط، لا تغيّر جرعة العلاج بنفسك</p><details><summary>تفاصيل الخطة</summary><p>٥ تمارين × مجموعتين لكل حصة كحجم مبدئي مقترح، الأوزان متروكة لك ولمدربك بعد ضبط خطة السكر، لا تصل للفشل العضلي ولا تحبس النفس، الإحماء لا يدخل في المجموعات المسجلة</p><p>يوم راحة بعد الحصص الست، وأضف راحة عند الحاجة، ليس مطلوبًا إنهاء كل الحصص إذا ظهر تعب أو هبوط</p><p>لا توجد ساعة كارديو مفروضة في هذا الجدول، مدة الكارديو وشدته تحتاجان مراجعة علاج السكر واستجابتك للتمرين</p><a class="link" href="https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise" target="_blank" rel="noopener">إرشادات جمعية السكري الأمريكية ↗</a></details></aside>`);
+ if(day===2||day===5){const e=main.querySelectorAll('.exercise')[4];e.querySelector('.muscle-target').insertAdjacentHTML('afterend','<p class="note" style="padding:0 18px">وزن الجسم: أدخل 0 كجم · <a class="link" href="https://ucanr.edu/sites/default/files/2021-02/345484.pdf" target="_blank" rel="noopener">شرح Power Up in 10 · CDPH بالصور ↗</a></p>')}
+ }if(view==='History')main.insertAdjacentHTML('beforeend','<p class="note">ده سجل البرنامج الجديد، <a class="link" href="legacy-ar.html">برنامجك السابق وسجله محفوظين هنا ↗</a></p>')};
+const originalSplitPhoto=photo;
+photo=function(d,i,large=false){if((d===2||d===5)&&i===4)return `<img src="media/crunch-1.jpg" alt="كرانش للبطن — الوضع الأول، المصدر Power Up in 10 · CDPH" loading="lazy">${large?'<img src="media/crunch-2.jpg" alt="كرانش للبطن — رفع الكتفين، المصدر Power Up in 10 · CDPH">':''}`;return originalSplitPhoto(d,i,large)};
+render();
